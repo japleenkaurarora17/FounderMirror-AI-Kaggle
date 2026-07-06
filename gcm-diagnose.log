@@ -1,0 +1,205 @@
+﻿Diagnose log at 2026-07-06T21:59:06Z
+
+AppPath: C:\Program Files\Git\mingw64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\mingw64\bin\
+Version: 2.6.1+786ab03440ddc82e807a97c0e540f5247e44cec6
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26200)
+Reading environment variables... OK
+ Variables:
+PROCESSOR_ARCHITEW6432=AMD64
+DriverData=C:\Windows\System32\Drivers\DriverData
+COMPUTERNAME=LAPTOP-SVBA67IF
+GIT_TRACE2_PARENT_SID=903b0fb0-57b0-4191-b02d-27e39c6376db
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+OneDrive=C:\Users\japle\OneDrive
+PYTHON_BASIC_REPL=1
+EFC_11412_344590478=1
+SESSIONNAME=Console
+BUNDLED_DEBUGPY_PATH=c:\Users\japle\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\libs\debugpy
+LANG=en_US.UTF-8
+EFC_11412_2946480783=1
+PROCESSOR_REVISION=8c01
+PYDEVD_DISABLE_FILE_VALIDATION=1
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC
+HOMEPATH=\Users\japle
+USERNAME=japle
+GIT_ASKPASS=c:\Users\japle\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\70789581cae28aa7\askpass.sh
+GIT_EXEC_PATH=C:/Program Files/Git/mingw64/libexec/git-core
+TEMP=C:\Users\japle\AppData\Local\Temp
+LOCALAPPDATA=C:\Users\japle\AppData\Local
+MSYSTEM=MINGW64
+TERM=xterm-256color
+COPILOT_DEBUG_NONCE=cc7ae7ba0e126c2b58831e4f3ef8110d
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 140 Stepping 1, GenuineIntel
+COLORTERM=truecolor
+windir=C:\WINDOWS
+PYTHONSTARTUP=c:\Users\japle\AppData\Roaming\Code\User\workspaceStorage\3609794cf913be2cb0c29ccbed0baf08\ms-python.python\pythonrc.py
+USERDOMAIN=LAPTOP-SVBA67IF
+VSCODE_NONCE=2eba7ffe-5f91-49f0-8ff8-0a17393bc818
+Path=C:/Program Files/Git/mingw64/libexec/git-core;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\japle\bin;c:\Users\japle\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\japle\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files (x86)\VMware\VMware Player\bin\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\dotnet\;C:\Users\japle\AppData\Local\Muse Hub\lib;C:\Program Files\Git\cmd;C:\Program Files\Java\jdk-21;C:\Program Files\apache-maven-3.9.11\bin;C:\Users\japle\Downloads\apache-maven-3.9.11-bin;C:\Program Files\apache-maven-3.9.11\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Users\japle\AppData\Local\agy\bin;C:\Users\japle\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\japle\AppData\Local\Programs\Python\Python313\;C:\Users\japle\AppData\Local\Microsoft\WindowsApps;C:\Users\japle\AppData\Local\Muse Hub\lib;C:\Users\japle\AppData\Local\Programs\Microsoft VS Code\bin;C:\msys64\ucrt64\bin;C:\Users\japle\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\japle\AppData\Local\GitHubDesktop\bin;C:\Users\japle\AppData\Roaming\npm;C:\Users\japle\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\japle\AppData\Local\Programs\Devin\bin;c:\Users\japle\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\scripts\noConfigScripts
+TERM_PROGRAM=vscode
+PROCESSOR_LEVEL=6
+NUMBER_OF_PROCESSORS=4
+TMPDIR=C:\Users\japle\AppData\Local\Temp
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+PROMPT=$P$G
+TERM_PROGRAM_VERSION=1.127.0
+VSCODE_GIT_ASKPASS_MAIN=c:\Users\japle\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\70789581cae28aa7\askpass-main.js
+ProgramFiles(x86)=C:\Program Files (x86)
+PUBLIC=C:\Users\Public
+VSCODE_GIT_IPC_HANDLE=\\.\pipe\vscode-git-78647f5eb3-sock
+MAVEN_HOME=C:\Program Files\apache-maven-3.9.11
+CommonProgramFiles=C:\Program Files (x86)\Common Files
+TMP=C:\Users\japle\AppData\Local\Temp
+VSCODE_DEBUGPY_ADAPTER_ENDPOINTS=c:\Users\japle\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\.noConfigDebugAdapterEndpoints\endpoint-acd3886ed725c414.txt
+IGCCSVC_DB=AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA5G7GsjvbXkuJsA83661GVAQAAAACAAAAAAAQZgAAAAEAACAAAACgio6W40R2ZgPI1rPHgqXkgcuUVH9NwhQV7MMn2vl0YAAAAAAOgAAAAAIAACAAAABL61CILirUXaVZ2kANTcHiyJDhdKzCtL7qo+Q0m9oe12AAAAC3BGZjWRSIR9CQoLHPhXd/Pt4ct7ip3fD+euAA86QjHVVH2nASNNI9f2IreRmCPrH9nEUuSRcU2wkN+zkxBXFd31PWeCEeZcg7OrQ4wySBuv+QYZqb5ty+YxNNDbxCBBpAAAAAaR7Sm7kHFugsGsKpFEK8ZnAqohK1F/QyECj0lPk1oO1SlfxLpnTdR/uOtC3Kcia483XhIXZpgdGyb5J+ITAJpA==
+PLINK_PROTOCOL=ssh
+ProgramData=C:\ProgramData
+ProgramW6432=C:\Program Files
+ProgramFiles=C:\Program Files (x86)
+EFC_11412_4126798990=1
+SystemRoot=C:\WINDOWS
+__COMPAT_LAYER=DetectorsAppHealth
+HOME=C:\Users\japle
+CommonProgramW6432=C:\Program Files\Common Files
+ZES_ENABLE_SYSMAN=1
+LOGONSERVER=\\LAPTOP-SVBA67IF
+USERPROFILE=C:\Users\japle
+VSCODE_GIT_ASKPASS_NODE=C:\Users\japle\AppData\Local\Programs\Microsoft VS Code\Code.exe
+USERDOMAIN_ROAMINGPROFILE=LAPTOP-SVBA67IF
+APPDATA=C:\Users\japle\AppData\Roaming
+HOMEDRIVE=C:
+PSModulePath=C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+EFC_11412_1592913036=1
+CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_18948_PMERDGNIRCJVHFNG
+PROCESSOR_ARCHITECTURE=x86
+OS=Windows_NT
+ComSpec=C:\WINDOWS\system32\cmd.exe
+SystemDrive=C:
+PT8HOME=C:\Program Files\Cisco Packet Tracer 8.2.1
+OneDriveConsumer=C:\Users\japle\OneDrive
+ALLUSERSPROFILE=C:\ProgramData
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\japle\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\japle\AppData\Local\Temp\03304eaaa94cbf9adbaa50a3'... OK
+Reading from temporary file 'C:\Users\japle\AppData\Local\Temp\03304eaaa94cbf9adbaa50a3'... OK
+Deleting temporary file 'C:\Users\japle\AppData\Local\Temp\03304eaaa94cbf9adbaa50a3'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\japle
+UserDataDirectoryPath: C:\Users\japle\.gcm
+GetCurrentDirectory(): C:\Users\japle\OneDrive\Desktop\FounderMirror-AI-Kaggle
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com...Sending HEAD request to https://example.com... OK
+ OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:62466/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.51.0.windows.1'
+Locating current repository...Git repository at 'C:/Users/japle/OneDrive/Desktop/FounderMirror-AI-Kaggle/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=openssl
+file:C:/Program Files/Git/etc/gitconfig	http.sslcainfo=C:/Program Files/Git/mingw64/etc/ssl/certs/ca-bundle.crt
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=false
+file:C:/Program Files/Git/etc/gitconfig	pull.rebase=false
+file:C:/Program Files/Git/etc/gitconfig	credential.helper=manager
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/japle/.gitconfig	user.email=japleenkaurarora007@gmail.com
+file:C:/Users/japle/.gitconfig	user.name=japleenkaurarora17
+file:C:/Users/japle/.gitconfig	core.editor="C:\Users\japle\AppData\Local\Programs\Microsoft VS Code\bin\code" --wait
+file:C:/Users/japle/.gitconfig	filter.lfs.required=true
+file:C:/Users/japle/.gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Users/japle/.gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Users/japle/.gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Users/japle/.gitconfig	credential.helper=manager-core
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://github.com/japleenkaurarora17/FounderMirror-AI-Kaggle.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Flow type is: Auto
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\japle\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\japle\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
+------------
+Diagnostic: GitHub API
+Skipped: False
+Success: True
+Exception: None
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint... OK
+

@@ -13,3 +13,8 @@ dist/
 
 # VS Code
 .vscode/
+
+__pycache__/
+*.pyc
+*.db
+gcm-diagnose.log

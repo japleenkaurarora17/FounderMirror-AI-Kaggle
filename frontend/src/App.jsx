@@ -2,20 +2,32 @@ import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate, Outlet } from 'react-router-dom';
 
 // Pages
-import Landing from './pages/Landing';
-import Dashboard from './pages/Dashboard';
-import AgentWorkspace from './pages/AgentWorkspace';
-import DecisionCoach from './pages/DecisionCoach';
-import DecisionJournal from './pages/DecisionJournal';
-import StartupMemory from './pages/StartupMemory';
-import Settings from './pages/Settings';
+import Login from "./pages/Login";
+import Landing from "./pages/Landing";
+import Dashboard from "./pages/Dashboard";
+import AgentWorkspace from "./pages/AgentWorkspace";
+import DecisionCoach from "./pages/DecisionCoach";
+import DecisionJournal from "./pages/DecisionJournal";
+import StartupMemory from "./pages/StartupMemory";
+import Settings from "./pages/Settings";
 
 // Layout & UI Shell Components
 import Sidebar from './components/Sidebar';
 import Navbar from './components/Navbar';
 import ToastContainer from './components/Toast';
 
+
+function ProtectedRoute({ children }) {
+  const loggedIn = localStorage.getItem("loggedIn");
+
+  if (!loggedIn) {
+    return <Navigate to="/" replace />;
+  }
+
+  return children;
+}
 // Dashboard layout wrapping navigation shell
+
 function AppLayout() {
   return (
     <div className="flex h-screen overflow-hidden bg-bg-dark text-white font-sans">
@@ -45,17 +57,25 @@ export default function App() {
     <Router>
       <Routes>
         {/* Public Landing Page */}
-        <Route path="/" element={<Landing />} />
+       <Route path="/" element={<Landing />} />
+<Route path="/login" element={<Login />} />
 
         {/* Authenticated Application Shell */}
-        <Route element={<AppLayout />}>
-          <Route path="/dashboard" element={<Dashboard />} />
-          <Route path="/workspace" element={<AgentWorkspace />} />
-          <Route path="/decision" element={<DecisionCoach />} />
-          <Route path="/journal" element={<DecisionJournal />} />
-          <Route path="/startup" element={<StartupMemory />} />
-          <Route path="/settings" element={<Settings />} />
-        </Route>
+       
+        <Route
+  element={
+    <ProtectedRoute>
+      <AppLayout />
+    </ProtectedRoute>
+  }
+>
+  <Route path="/dashboard" element={<Dashboard />} />
+  <Route path="/workspace" element={<AgentWorkspace />} />
+  <Route path="/decision" element={<DecisionCoach />} />
+  <Route path="/journal" element={<DecisionJournal />} />
+  <Route path="/startup" element={<StartupMemory />} />
+  <Route path="/settings" element={<Settings />} />
+</Route>
 
         {/* Fallback Redirection */}
         <Route path="*" element={<Navigate to="/" replace />} />

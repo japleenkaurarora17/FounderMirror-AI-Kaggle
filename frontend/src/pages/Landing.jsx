@@ -32,12 +32,21 @@ export default function Landing() {
         </div>
         
         <div className="flex items-center gap-4">
-          <Button variant="ghost" onClick={() => navigate('/dashboard')} size="sm">
-            Sign In
-          </Button>
-          <Button variant="secondary" onClick={() => navigate('/dashboard')} size="sm">
-            Launch Platform
-          </Button>
+          <Button variant="ghost" onClick={() => navigate('/login')} size="sm">
+  Sign In
+</Button>
+
+<Button
+  variant="secondary"
+  onClick={() => {
+    localStorage.setItem("loggedIn", "true");
+    localStorage.setItem("businessName", "FounderMirror Demo");
+    navigate("/dashboard");
+  }}
+  size="sm"
+>
+  🚀 Try Demo
+</Button>
         </div>
       </header>
 
@@ -50,7 +59,7 @@ export default function Landing() {
         <div className="relative z-10 flex flex-col items-center">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-xs font-semibold text-secondary mb-6 tracking-wide uppercase">
             <Sparkles size={14} className="animate-pulse" />
-            <span>Kaggle Special Edition MVP</span>
+            <span>FOUNDERMIRRORAI</span>
           </div>
           
           <h2 className="text-4xl sm:text-6xl font-extrabold font-display leading-[1.1] tracking-tight max-w-4xl text-white">
@@ -66,23 +75,28 @@ export default function Landing() {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 mt-10 w-full sm:w-auto">
-            <Button 
-              variant="primary" 
-              onClick={() => navigate('/dashboard')} 
-              size="lg"
-              icon={ArrowRight}
-              iconPosition="right"
-            >
-              Start Building
-            </Button>
-            <Button 
-              variant="outline" 
-              onClick={() => navigate('/workspace')} 
-              size="lg"
-              icon={Terminal}
-            >
-              Watch Agent Workspace Demo
-            </Button>
+           <Button
+  variant="primary"
+  onClick={() => navigate('/login')}
+  size="lg"
+  icon={ArrowRight}
+  iconPosition="right"
+>
+  Get Started
+</Button>
+
+<Button
+  variant="outline"
+  onClick={() => {
+    localStorage.setItem("loggedIn", "true");
+    localStorage.setItem("businessName", "FounderMirror Demo");
+    navigate("/dashboard");
+  }}
+  size="lg"
+  icon={Terminal}
+>
+  🚀 Try Demo
+</Button>
           </div>
         </div>
       </section>

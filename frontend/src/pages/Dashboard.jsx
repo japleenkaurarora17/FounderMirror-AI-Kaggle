@@ -60,7 +60,7 @@ export default function Dashboard() {
     <div className="flex-grow p-6 sm:p-8 animate-fade-in">
       {/* Page Header */}
       <PageHeader
-        title={`${greeting}, Founder`}
+  title={`${greeting}, ${localStorage.getItem("businessName") || "Founder"} 👋`}
         subtitle="Here is the current state of your Startup Memory and co-founder agent activity."
         actions={
           <Button 
@@ -73,6 +73,11 @@ export default function Dashboard() {
           </Button>
         }
       />
+   <div className="flex flex-wrap gap-3 mb-8">
+  <Badge variant="primary">🚀 Demo Workspace</Badge>
+  <Badge variant="primary">🤖 AI Agents Ready</Badge>
+  <Badge variant="primary">🧠 Gemini Connected</Badge>
+</div>
 
       {/* KPI Cards Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-8">

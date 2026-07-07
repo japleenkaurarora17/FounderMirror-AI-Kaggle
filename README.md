@@ -6,11 +6,31 @@ FounderMirror AI is a multi-agent AI platform designed to help solo founders mak
 
 ---
 
-## 🌟 Overview
+# 🌍 Problem Statement
 
-Building a startup alone often means making high-impact decisions without experienced advisors or mentors. FounderMirror AI bridges this gap by acting as an AI-powered co-founder that provides strategic guidance through collaborative reasoning.
+Solo founders make hundreds of high-impact business decisions with limited access to experienced advisors or executive leadership.
 
-The platform combines multiple AI agents with persistent startup memory to deliver context-aware recommendations tailored to each business.
+Traditional AI assistants generate isolated responses without remembering business context, challenging assumptions, or evaluating multiple perspectives.
+
+Founders need an AI system that thinks like an executive team—not just another chatbot.
+
+---
+
+# 💡 Solution
+
+FounderMirror AI simulates an AI executive team using multiple specialized agents.
+
+Instead of generating a single response, each AI agent contributes its own expertise before producing a final strategic recommendation.
+
+The platform combines:
+
+- 🤖 Multi-Agent Collaboration
+- 🧠 Persistent Startup Memory
+- 📖 Decision Journal
+- 📊 Founder Dashboard
+- 🎯 AI Decision Coach
+
+This enables founders to receive balanced, context-aware, and explainable business guidance.
 
 ---
 
@@ -120,6 +140,8 @@ The application includes a demo experience:
 ---
 
 # 🏗️ System Architecture
+image : <img width="1536" height="1024" alt="system architecture" src="https://github.com/user-attachments/assets/3bab1e7a-1b1b-4d22-8f69-bf04b9c28a40" />
+
 
 ```
                 ┌─────────────────────┐
